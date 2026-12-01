@@ -1,0 +1,10 @@
+# Build & log
+logs/
+*.log
+
+# Backup lokal (bukan bagian repo)
+.termux-linux-themes-backup/
+
+# OS
+__pycache__/
+.DS_Store
