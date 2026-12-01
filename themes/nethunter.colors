@@ -1,0 +1,23 @@
+# Kali NetHunter — biru gelap ala Kali Linux / NetHunter.
+# Dipakai Termux: salin ke ~/.termux/colors.properties lalu termux-reload-settings.
+# CATATAN: ini hanya TEMA tampilan. NetHunter asli butuh HP root + kernel
+# NetHunter + chroot Kali — tidak bisa didapat hanya dengan ganti tema.
+background=#0B0E14
+foreground=#D8DEE9
+cursor=#367BF0
+color0=#0B0E14
+color1=#BF616A
+color2=#A3BE8C
+color3=#EBCB8B
+color4=#367BF0
+color5=#B48EAD
+color6=#88C0D0
+color7=#D8DEE9
+color8=#4C566A
+color9=#BF616A
+color10=#A3BE8C
+color11=#EBCB8B
+color12=#5B9BF5
+color13=#B48EAD
+color14=#8FBCBB
+color15=#ECEFF4

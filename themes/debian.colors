@@ -1,0 +1,21 @@
+# Debian — gelap dengan aksen merah Debian #D70A53.
+# Dipakai Termux: salin ke ~/.termux/colors.properties lalu termux-reload-settings.
+background=#0D0D0D
+foreground=#E8E8E8
+cursor=#D70A53
+color0=#1A1A1A
+color1=#D70A53
+color2=#4E9A06
+color3=#C4A000
+color4=#3465A4
+color5=#75507B
+color6=#06989A
+color7=#D3D7CF
+color8=#555753
+color9=#FF2E7E
+color10=#8AE234
+color11=#FCE94F
+color12=#729FCF
+color13=#AD7FA8
+color14=#34E2E2
+color15=#FFFFFF
